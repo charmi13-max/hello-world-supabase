@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World - Supabase</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated Background Shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="container fade-in-up">
+        <header>
+            <div class="logo-box">
+                <div class="logo-pulse"></div>
+                <div class="logo-circle"></div>
+            </div>
+            <h1>Supabase <span>App</span></h1>
+        </header>
+
+        <main class="card">
+            <!-- Result Section -->
+            <div class="section-panel active" id="resultSection">
+                <div class="connection-status pulse-status">
+                    <span class="status-dot"></span> Connected
+                </div>
+                <h2>Database Message</h2>
+                <div class="message-box floating">
+                    <p id="dbMessage">Loading message...</p>
+                </div>
+                <div class="success-confetti" id="confettiContainer"></div>
+            </div>
+
+            <div class="error-box" id="errorBox"></div>
+        </main>
+    </div>
+
+    <!-- Load Supabase UMD build -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
